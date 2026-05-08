@@ -1,0 +1,20 @@
+{
+  "packageDirectories": [
+    {
+      "versionName": "ver 0.1",
+      "versionNumber": "0.1.0.NEXT",
+      "path": "force-app",
+      "default": true,
+      "package": "DemoBasu2GP1",
+      "versionDescription": ""
+    }
+  ],
+  "name": "Demo2GPPackage",
+  "namespace": "DemoBasu2GP",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "66.0",
+  "defaultLwcLanguage": "javascript",
+  "packageAliases": {
+    "DemoBasu2GP1": "0HodM0000003KOnSAM"
+  }
+}
